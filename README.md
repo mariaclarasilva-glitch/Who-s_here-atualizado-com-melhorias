@@ -1,5 +1,6 @@
 # Who-s_here-atualizado-com-melhorias
 Versão atualizada com adicionais de minigames de pesca, cervejaria e cutscene
+[read_me (1).txt](https://github.com/user-attachments/files/35653032/read_me.1.txt)
 WHO IS HERE  
 Jogo RPG de terror e mistério em pixel art pelo Python 
 
