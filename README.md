@@ -1,4 +1,5 @@
 # Who-s_here-atualizado-com-melhorias
+Versão atualizada com adicionais de minigames de pesca, cervejaria e cutscene
 WHO IS HERE  
 Jogo RPG de terror e mistério em pixel art pelo Python 
 
